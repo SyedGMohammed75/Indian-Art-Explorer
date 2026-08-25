@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indian Art Explorer</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">DIGITAL ART HISTORY • INDIA</p>
+      <h1>Indian Art<br><span>Explorer</span></h1>
+      <p class="hero-text">Trace the geographic spread of India's artistic traditions—from ancient cave paintings and temple sculpture to folk traditions and modern art.</p>
+      <a href="#explorer" class="cta">Explore the map ↓</a>
+    </div>
+    <div class="hero-art">✦</div>
+  </header>
+
+  <main id="explorer">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">THE JOURNEY</p>
+        <h2>Art changes when you cross a region.</h2>
+      </div>
+      <p>Explore important locations, discover their art forms, and see how geography, religion, kingdoms, materials and local traditions shaped Indian art.</p>
+    </section>
+
+    <section class="controls">
+      <div class="search-wrap">
+        <label for="search">Search locations</label>
+        <input id="search" type="search" placeholder="Try Ajanta, painting, Odisha...">
+      </div>
+      <div class="filters">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="Ancient">Ancient</button>
+        <button class="filter" data-filter="Medieval">Medieval</button>
+        <button class="filter" data-filter="Folk">Folk</button>
+        <button class="filter" data-filter="Modern">Modern</button>
+      </div>
+    </section>
+
+    <section class="map-layout">
+      <aside class="location-panel">
+        <div class="panel-top">
+          <span id="resultCount">12 locations</span>
+          <button id="resetBtn" class="text-btn">Reset</button>
+        </div>
+        <div id="locationList"></div>
+      </aside>
+      <div id="map"></div>
+    </section>
+
+    <section class="timeline-section">
+      <p class="eyebrow">ACROSS TIME</p>
+      <h2>A visual journey through periods</h2>
+      <div class="timeline">
+        <div class="time-item"><span>2nd c. BCE</span><strong>Ajanta</strong><small>Buddhist painting</small></div>
+        <div class="time-item"><span>3rd c. BCE</span><strong>Sanchi</strong><small>Buddhist architecture</small></div>
+        <div class="time-item"><span>7th c.</span><strong>Mamallapuram</strong><small>Pallava sculpture</small></div>
+        <div class="time-item"><span>10th–13th c.</span><strong>Khajuraho</strong><small>Temple sculpture</small></div>
+        <div class="time-item"><span>14th–16th c.</span><strong>Hampi</strong><small>Vijayanagara art</small></div>
+        <div class="time-item"><span>20th c.</span><strong>Santiniketan</strong><small>Modern Indian art</small></div>
+      </div>
+    </section>
+
+    <section class="facts">
+      <div class="fact-card">
+        <span>01</span>
+        <h3>Painting</h3>
+        <p>From Ajanta's murals to Madhubani and Pattachitra, painting traditions reveal regional stories, beliefs and visual languages.</p>
+      </div>
+      <div class="fact-card">
+        <span>02</span>
+        <h3>Sculpture</h3>
+        <p>Stone, bronze and other materials were shaped into religious images, architectural decoration and powerful narratives.</p>
+      </div>
+      <div class="fact-card">
+        <span>03</span>
+        <h3>Architecture</h3>
+        <p>Caves, stupas, temples and monumental complexes show how artistic expression became part of India's built environment.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Indian Art Explorer</strong>
+    <span>Educational interactive map • Built with Leaflet & OpenStreetMap</span>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
